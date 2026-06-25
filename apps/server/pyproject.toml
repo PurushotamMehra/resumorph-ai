@@ -1,0 +1,25 @@
+[project]
+name = "resume-ai-server"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.12",
+    "httpx==0.28.1",
+    "pdfplumber==0.11.6",
+    "pydantic-settings==2.9.1",
+    "pypdf==5.5.0",
+    "python-docx==1.1.2",
+    "python-multipart==0.0.20",
+    "sqlmodel==0.0.24",
+    "uvicorn[standard]==0.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff==0.11.9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
